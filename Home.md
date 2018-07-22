@@ -1,1 +1,3 @@
-Welcome to the SprawlLAGame wiki!
+# LA Sprawl
+
+## Characters
