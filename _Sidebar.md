@@ -1,1 +1,1 @@
-- [Home](GMTim/SprawlLAGame/wiki/Home)
+- [Home](GMTim/SprawlLAGame/wiki)
