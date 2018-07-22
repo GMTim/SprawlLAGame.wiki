@@ -1,3 +1,3 @@
 # LA Sprawl
 
-## Characters
+## [Characters](/GMTim/SprawlLAGame/wiki/Characters)
