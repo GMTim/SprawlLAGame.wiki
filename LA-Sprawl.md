@@ -1,3 +1,0 @@
-# LA Sprawl
-
-## Characters
