@@ -24,3 +24,7 @@ _Why_: Necessity
 - **[Jonny C. Vid](/GMTim/SprawlLAGame/wiki/Jonny-C.-Vid)**: +1
 - **[Memory Card](/GMTim/SprawlLAGame/wiki/Memory-Card)**: +1
 - **[Mr. Johnson](/GMTim/SprawlLAGame/wiki/Mr.-Johnson)**: +1
+
+## Moves
+- **Chromed**
+- **Iceman**
