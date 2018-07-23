@@ -21,6 +21,8 @@ _Why_:
 
 
 ## Contacts
+- **[Abbott](/GMTim/SprawlLAGame/wiki/Abbott)**: 
+- **[Grandfather Trung](/GMTim/SprawlLAGame/wiki/Grandfather-Trung)**: 
 
 ## Links
 - **[Kid](/GMTim/SprawlLAGame/wiki/Kid)**: +1
