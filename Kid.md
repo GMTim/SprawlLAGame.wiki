@@ -1,3 +1,20 @@
 ## Basic Information
 - **Real Name**: Derrick Smith
 - **Playbook**: Driver
+
+## Stats
+- **Cool**: +2
+- **Edge**: 0
+- **Meat**: +1
+- **Mind**: 0
+- **Style**: -1
+- **Synth**: +1
+
+## Directives
+- **Intimate**: When you put your friend waitress from the diner ahead of the mission, mark experience.
+- **Rejected**: When your former membership with [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD) hinders the mission, mark experience.
+
+## Cyberware
+- **Horizon Linktek™**: Neural Interface with Remote Control Modual (`+encryption` `+inaccessible partition`)
+_Why_: Forced by [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD)
+- **Mondo X-Nerve™**: Synthetic Nerves (`+damaging`)
