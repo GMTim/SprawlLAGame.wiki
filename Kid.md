@@ -20,6 +20,10 @@ _Why_: Forced by [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD)
 - **Mondo X-Nerve™**: Synthetic Nerves (`+damaging`)
 _Why_: Necessity
 
+## Contacts
+- **[Mr. Johnson](/GMTim/SprawlLAGame/wiki/Mr.-Johnson)**: Executive of [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD). Stole his car, and owes him one last favor.
+- **[Frank West](/GMTim/SprawlLAGame/wiki/Frank-West)**: HR Rep for [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD). Mr. Johnson coerced him to join a mission as lookout but was saved by Kid.
+
 ## Links
 - **[Jonny C. Vid](/GMTim/SprawlLAGame/wiki/Jonny-C.-Vid)**: +1
 - **[Memory Card](/GMTim/SprawlLAGame/wiki/Memory-Card)**: +1
