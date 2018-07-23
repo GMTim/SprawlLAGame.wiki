@@ -30,4 +30,5 @@ _Why_:
 - **War Correspondent**
 
 ## Special Equipment
-- [Skin & Sin](/GMTim/SprawlLAGame/wiki/Skin-&-Sin) Safe Word™
+- [Skin & Sin](/GMTim/SprawlLAGame/wiki/Skin-&-Sin) Safe Word™ (Hand Taser)
+- [Skin & Sin](/GMTim/SprawlLAGame/wiki/Skin-&-Sin) Good Shit™ (Trauma Derms)
