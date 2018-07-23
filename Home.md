@@ -5,6 +5,8 @@
 - [Jonny C. Vid](/GMTim/SprawlLAGame/wiki/Jonny-C.-Vid)
 - [Memory Card](/GMTim/SprawlLAGame/wiki/Memory-Card)
 
+## [Contacts](/GMTim/SprawlLAGame/wiki/Contacts)
+
 ## [Corporations](/GMTim/SprawlLAGame/wiki/Corporations)
 - [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD)
 - [Mondo Corp](/GMTim/SprawlLAGame/wiki/Mondo-Corp)
