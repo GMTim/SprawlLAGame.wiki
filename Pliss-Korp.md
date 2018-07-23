@@ -1,5 +1,5 @@
 ## Major Interests
 - Corrections
-- Incarceration,
-- Construction,
+- Incarceration
+- Construction
 - Labor
