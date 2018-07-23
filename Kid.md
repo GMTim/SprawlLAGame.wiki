@@ -34,4 +34,6 @@ _Why_: Necessity
 - **Iceman**
 
 ## Special Equipment
-- **[The Alleged Car](/GMTim/SprawlLAGame/wiki/The-Alleged-Car)**
+- [The Alleged Car](/GMTim/SprawlLAGame/wiki/The-Alleged-Car)
+- [Mondo](/GMTim/SprawlLAGame/wiki/Mondo-Corp) X-Games™: Synth Leathers
+- [Pliss Korp](/GMTim/SprawlLAGame/wiki/Pliss-Korp) Crime Stopper™: Heavy Pistol
