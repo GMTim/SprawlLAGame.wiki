@@ -1,2 +1,2 @@
 ## General Information
-- **Leader**: Grandfather Trong
+- **Leader**: [Grandfather Trung](/GMTim/SprawlLAGame/wiki/Grandfather-Trung)
