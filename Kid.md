@@ -18,3 +18,4 @@
 - **Horizon Linktek™**: Neural Interface with Remote Control Modual (`+encryption` `+inaccessible partition`)
 _Why_: Forced by [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD)
 - **Mondo X-Nerve™**: Synthetic Nerves (`+damaging`)
+_Why_: Necessity
