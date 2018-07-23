@@ -21,7 +21,7 @@ _Why_: Forced by [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD)
 _Why_: Necessity
 
 ## Contacts
-- **[Mr. Johnson](/GMTim/SprawlLAGame/wiki/Mr.-Johnson)**: Executive of [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD). Stole his car, and owes him one last favor.
+- **[Mr. Johnson](/GMTim/SprawlLAGame/wiki/Mr.-Johnson)**: Executive of [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD). Stole his [car](/GMTim/SprawlLAGame/wiki/The-Alleged-Car), and owes him one last favor.
 - **[Frank West](/GMTim/SprawlLAGame/wiki/Frank-West)**: HR Rep for [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD). Mr. Johnson coerced him to join a mission as lookout but was saved by Kid.
 
 ## Links
