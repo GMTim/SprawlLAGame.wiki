@@ -6,6 +6,7 @@
 - [Memory Card](/GMTim/SprawlLAGame/wiki/Memory-Card)
 
 ## [Contacts](/GMTim/SprawlLAGame/wiki/Contacts)
+- [Frank West](/GMTim/SprawlLAGame/wiki/Frank-West)
 - [Mr. Johnson](/GMTim/SprawlLAGame/wiki/Mr.-Johnson)
 
 ## [Corporations](/GMTim/SprawlLAGame/wiki/Corporations)
