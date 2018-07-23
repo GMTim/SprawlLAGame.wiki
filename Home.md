@@ -6,6 +6,7 @@
 - [Memory Card](/GMTim/SprawlLAGame/wiki/Memory-Card)
 
 ## [Contacts](/GMTim/SprawlLAGame/wiki/Contacts)
+- [Mr. Johnson](/GMTim/SprawlLAGame/wiki/Mr.-Johnson)
 
 ## [Corporations](/GMTim/SprawlLAGame/wiki/Corporations)
 - [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD)
