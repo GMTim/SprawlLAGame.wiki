@@ -32,3 +32,6 @@ _Why_: Necessity
 ## Moves
 - **Chromed**
 - **Iceman**
+
+## Special Equipment
+- **[The Alleged Car](/GMTim/SprawlLAGame/wiki/The-Alleged-Car)**
