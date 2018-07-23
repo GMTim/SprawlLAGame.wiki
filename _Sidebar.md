@@ -1,3 +1,4 @@
 - [Home](/GMTim/SprawlLAGame/wiki)
 - [Characters](/GMTim/SprawlLAGame/wiki/Characters)
 - [Corporations](/GMTim/SprawlLAGame/wiki/Corporations)
+- [Other Organizations](/GMTim/SprawlLAGame/wiki/Other-Organizations)
