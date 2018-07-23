@@ -15,7 +15,7 @@
 - **Vengeful**: When your harm [Horizon LLD](/GMTim/SprawlLAGame/wiki/Horizon-LLD) or their interests, mark experience.
 
 ## Cyberware
-- **Skin & Sin Peepers™**: Cybereyes (`+light amplification` `+recording`)
+- **[Skin & Sin](/GMTim/SprawlLAGame/wiki/Skin-&-Sin) Peepers™**: Cybereyes (`+light amplification` `+recording`)
 _Why_: 
 - : Cybercoms (`+encrypted` `+jamming`)
 
@@ -28,3 +28,6 @@ _Why_:
 
 ## Moves
 - **War Correspondent**
+
+## Special Equipment
+- [Skin & Sin](/GMTim/SprawlLAGame/wiki/Skin-&-Sin) Safe Word™
