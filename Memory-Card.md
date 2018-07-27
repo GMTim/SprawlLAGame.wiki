@@ -12,8 +12,8 @@
 - **Synth**: -1
 
 ## Directives
-- **Network**: When your membership in (Delete System 32)[/GMTim/SprawlLAGame/wiki/Delete-System-32] hinders the mission, mark experience.
-- **Protective**: When you put your responsibilities to (Delete System 32)[/GMTim/SprawlLAGame/wiki/Delete-System-32] ahead of the mission, mark experience.
+- **Network**: When your membership in [Delete System 32](/GMTim/SprawlLAGame/wiki/Delete-System-32) hinders the mission, mark experience.
+- **Protective**: When you put your responsibilities to [Delete System 32](/GMTim/SprawlLAGame/wiki/Delete-System-32) ahead of the mission, mark experience.
 
 ## Cyberware 
 - : Cybercoms (`+encrypted` `+recording`)
