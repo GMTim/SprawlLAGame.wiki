@@ -5,6 +5,7 @@
 ## Known Products
 ### Clothing
 - Mondo X-Games™: Synth Leathers
+- Mondo Storm Stopper™: Armored Coat
 ### Comunications
 - Mondo Corp Private Party Starter Set™: Comunications Gear (+encrypted)
 ### Cyberware
