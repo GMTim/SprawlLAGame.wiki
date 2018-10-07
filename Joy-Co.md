@@ -10,5 +10,7 @@
 ## Known Products
 ### Advanced Biologicals
 - Joy Co. Skeleton Key™: Advanced DNA Metrics Key
-### Hand Weapon
+### Armor
+- Joy Co. Renox Leather - Armored Clothing
+### Weapons
 - Joy Co. Tranquilizer™: Hand Taser
